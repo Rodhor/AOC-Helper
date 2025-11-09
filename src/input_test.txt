@@ -1,0 +1,7 @@
+Test input file for debugging.
+Used to verify read logic.
+Contains example lines:
+A
+B
+C
+Done.

@@ -1,0 +1,8 @@
+Input file to test.
+This file contains multiple lines.
+Each line simulates real input data.
+Example:
+line 1: user_id=42
+line 2: score=91
+line 3: completed=true
+End of file.
