@@ -59,7 +59,7 @@ aoc --dry-run --verbose
 1. Reads the folder structure under `completed/`
 2. Determines the next `(year, day)` combination
 3. Creates a new directory `completed/<year>/<day>/`
-4. Moves all `.rs`, `.txt`, `.rss` files from `src/` to the new folder
+4. Moves all `.rs`, `.txt` files from `src/` to the new folder
 5. Generates fresh `input.txt`, `input_test.txt`, and `main.rs`
 6. Outputs a list of moved files
 7. Finishes with a ready-to-start template for the next day
