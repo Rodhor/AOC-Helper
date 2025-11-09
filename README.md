@@ -8,7 +8,7 @@ It archives the current day’s solution files and generates a clean new startin
 ## Features
 
 - Automatically detects the next year/day based on existing folder structure
-- Moves all relevant files (`.rs`, `.txt`, `.rss`) from `src/` into `completed/<year>/<day>/`
+- Moves all relevant files (`.rs`, `.txt`) from `src/` into `completed/<year>/<day>/`
 - Generates new placeholder input files (`input.txt`, `input_test.txt`)
 - Creates a fresh `src/main.rs` template ready for the next challenge
 - Optional `--dry-run` mode for safe preview
